@@ -1,5 +1,63 @@
 {
- "date": "2026-11-26",
- "count": 0,
- "papers": []
+ "date": "2026-11-27",
+ "count": 4,
+ "papers": [
+  {
+   "id": "10.1109/jlt.2026.3727319",
+   "title": "A Polarimetric Multi-Longitudinal-Mode Fiber Laser Sensor Based on a Hi-Bi EDF and Beat Frequency Demodulation for the Sensing of Transverse Load",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-08-25",
+   "url": "https://doi.org/10.1109/jlt.2026.3727319",
+   "one_line": "Hi-Bi EDFと偏光ビート周波数復調による横荷重ファイバーレーザーセンサー",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2611.35537",
+   "title": "Randomly Coupled Multicore Fibers for Data-Efficient Speckle Sensing",
+   "journal": "arXiv (preprint)",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.35537",
+   "one_line": "ランダム結合マルチコアファイバで超低次元スペックルセンシングを実現",
+   "tags": [
+    "shape-sensing",
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1038/s41467-026-79825-7",
+   "title": "Dual-comb photoacoustic Brillouin spectroscopy of optomechanical dynamics in gas-filled microstructured hollow-core fibers",
+   "journal": "Nature Communications",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.1038/s41467-026-79825-7",
+   "one_line": "デュアルコム光音響ブリルアン分光でガス充填中空コアファイバーのオプトメカニカル計測",
+   "tags": [
+    "Brillouin",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2611.36332",
+   "title": "High-power Brillouin photonics in a low-loss, foundry Si_{3}N_{4} platform",
+   "journal": "arXiv (preprint)",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36332",
+   "one_line": "低損失ファウンドリSi₃N₄プラットフォームで高出力SBSを実現",
+   "tags": [
+    "Brillouin",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
 }
