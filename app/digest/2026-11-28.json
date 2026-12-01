@@ -1,0 +1,77 @@
+{
+ "date": "2026-11-28",
+ "count": 5,
+ "papers": [
+  {
+   "id": "10.1364/oe.620734",
+   "title": "Simulation-trained CNN for accelerated relative-shift estimation in kilometer-scale OFDR strain sensing",
+   "journal": "Optics Express",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/oe.620734",
+   "one_line": "合成データ学習CNNでkm級OFDR歪み計測を高速化",
+   "tags": [
+    "Rayleigh",
+    "OFDR",
+    "ML"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.620743",
+   "title": "Interference-fading suppression in φ-OTDR using chip-level phase-shifted Golay coding and sliding rotated-vector sum",
+   "journal": "Optics Express",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1364/oe.620743",
+   "one_line": "φ-OTDRでGolay符号にチップ内位相多様性を統合しRVSでフェーディング抑圧",
+   "tags": [
+    "Phi-OTDR",
+    "DAS"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2611.38959",
+   "title": "Gaussian process regression-based inverse estimation of strain and temperature using phase shift fiber cavity ring down spectroscopy",
+   "journal": "arXiv (preprint)",
+   "date": "2026-11-28",
+   "url": "https://arxiv.org/abs/2611.38959",
+   "one_line": "GPRとPS-CRDSを融合したFBGキャビティによるひずみ・温度同時計測",
+   "tags": [
+    "FBG",
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.619908",
+   "title": "Distributed acoustic sensing speech enhancement with channel adaptation, phase-temporal modeling, and wavelet constraints",
+   "journal": "Optics Express",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/oe.619908",
+   "one_line": "DAS収音の極低SNR音声をウェーブレット・位相制約付きLSTMネットで強調",
+   "tags": [
+    "DAS",
+    "ML"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3727887",
+   "title": "A Weakly-Guiding Low-Loss and Low-Crosstalk Center-Raised Ring-Core Fiber With Seven OAM Mode Groups Containing High-Order Radial Modes",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-08-26",
+   "url": "https://doi.org/10.1109/jlt.2026.3727887",
+   "one_line": "7OAMモード群対応の低損失・低クロストークリングコアファイバーを設計・製作",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}

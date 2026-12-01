@@ -1,30 +1,45 @@
 {
- "date": "2026-11-27",
- "count": 4,
+ "date": "2026-11-28",
+ "count": 5,
  "papers": [
   {
-   "id": "10.1109/jlt.2026.3727319",
-   "title": "A Polarimetric Multi-Longitudinal-Mode Fiber Laser Sensor Based on a Hi-Bi EDF and Beat Frequency Demodulation for the Sensing of Transverse Load",
-   "journal": "Journal of Lightwave Technology",
-   "date": "2026-08-25",
-   "url": "https://doi.org/10.1109/jlt.2026.3727319",
-   "one_line": "Hi-Bi EDFと偏光ビート周波数復調による横荷重ファイバーレーザーセンサー",
+   "id": "10.1364/oe.620734",
+   "title": "Simulation-trained CNN for accelerated relative-shift estimation in kilometer-scale OFDR strain sensing",
+   "journal": "Optics Express",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/oe.620734",
+   "one_line": "合成データ学習CNNでkm級OFDR歪み計測を高速化",
    "tags": [
-    "FBG",
-    "other"
+    "Rayleigh",
+    "OFDR",
+    "ML"
    ],
    "no_abstract": false,
    "followup": false
   },
   {
-   "id": "arxiv:2611.35537",
-   "title": "Randomly Coupled Multicore Fibers for Data-Efficient Speckle Sensing",
-   "journal": "arXiv (preprint)",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.35537",
-   "one_line": "ランダム結合マルチコアファイバで超低次元スペックルセンシングを実現",
+   "id": "10.1364/oe.620743",
+   "title": "Interference-fading suppression in φ-OTDR using chip-level phase-shifted Golay coding and sliding rotated-vector sum",
+   "journal": "Optics Express",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1364/oe.620743",
+   "one_line": "φ-OTDRでGolay符号にチップ内位相多様性を統合しRVSでフェーディング抑圧",
    "tags": [
-    "shape-sensing",
+    "Phi-OTDR",
+    "DAS"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2611.38959",
+   "title": "Gaussian process regression-based inverse estimation of strain and temperature using phase shift fiber cavity ring down spectroscopy",
+   "journal": "arXiv (preprint)",
+   "date": "2026-11-28",
+   "url": "https://arxiv.org/abs/2611.38959",
+   "one_line": "GPRとPS-CRDSを融合したFBGキャビティによるひずみ・温度同時計測",
+   "tags": [
+    "FBG",
     "ML",
     "other"
    ],
@@ -32,28 +47,27 @@
    "followup": false
   },
   {
-   "id": "10.1038/s41467-026-79825-7",
-   "title": "Dual-comb photoacoustic Brillouin spectroscopy of optomechanical dynamics in gas-filled microstructured hollow-core fibers",
-   "journal": "Nature Communications",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.1038/s41467-026-79825-7",
-   "one_line": "デュアルコム光音響ブリルアン分光でガス充填中空コアファイバーのオプトメカニカル計測",
+   "id": "10.1364/oe.619908",
+   "title": "Distributed acoustic sensing speech enhancement with channel adaptation, phase-temporal modeling, and wavelet constraints",
+   "journal": "Optics Express",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/oe.619908",
+   "one_line": "DAS収音の極低SNR音声をウェーブレット・位相制約付きLSTMネットで強調",
    "tags": [
-    "Brillouin",
-    "other"
+    "DAS",
+    "ML"
    ],
    "no_abstract": false,
    "followup": false
   },
   {
-   "id": "arxiv:2611.36332",
-   "title": "High-power Brillouin photonics in a low-loss, foundry Si_{3}N_{4} platform",
-   "journal": "arXiv (preprint)",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36332",
-   "one_line": "低損失ファウンドリSi₃N₄プラットフォームで高出力SBSを実現",
+   "id": "10.1109/jlt.2026.3727887",
+   "title": "A Weakly-Guiding Low-Loss and Low-Crosstalk Center-Raised Ring-Core Fiber With Seven OAM Mode Groups Containing High-Order Radial Modes",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-08-26",
+   "url": "https://doi.org/10.1109/jlt.2026.3727887",
+   "one_line": "7OAMモード群対応の低損失・低クロストークリングコアファイバーを設計・製作",
    "tags": [
-    "Brillouin",
     "other"
    ],
    "no_abstract": false,
