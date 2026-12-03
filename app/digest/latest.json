@@ -1,5 +1,240 @@
 {
- "date": "2026-11-29",
- "count": 0,
- "papers": []
+ "date": "2026-11-30",
+ "count": 17,
+ "papers": [
+  {
+   "id": "10.1109/jsen.2026.3739049",
+   "title": "FBG monitoring information and Winkler beam theory integrated displacement reconstruction and settlement detection of multi-layer pavements",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3739049",
+   "one_line": "FBGとWinkler梁理論を統合した多層舗装の変位再構築・沈下検出手法",
+   "tags": [
+    "FBG",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/photonics13121141",
+   "title": "Experimental and Field Implementation of FBG and Distributed Fiber-Optic Sensors for Structural Health Monitoring of Concrete Structures",
+   "journal": "Photonics",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3390/photonics13121141",
+   "one_line": "FBG・Rayleigh・BrillouinをRC構造SHMに複合実証",
+   "tags": [
+    "FBG",
+    "Rayleigh",
+    "Brillouin",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3744392",
+   "title": "Label-Efficient Urban Traffic Monitoring Using Dark-Fiber Distributed Acoustic Sensing",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3744392",
+   "one_line": "少量ラベルでDAS都市交通軌跡を高精度抽出する自己教師あり学習フレームワーク",
+   "tags": [
+    "DAS",
+    "ML",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s26237576",
+   "title": "Dynamic Increment-Constrained Sparse Phase Correction for Interference Fading in Distributed Acoustic Sensing",
+   "journal": "Sensors",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3390/s26237576",
+   "one_line": "DASの干渉フェージングをゲージ差分前にスパース位相補正で修復",
+   "tags": [
+    "DAS",
+    "Phi-OTDR"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3726542",
+   "title": "Experimental Study on AFBGA Sensor for Stress–Vibration Safety Monitoring of Bolt Supporting Roadway",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-08-28",
+   "url": "https://doi.org/10.1109/jsen.2026.3726542",
+   "one_line": "AFBGA を用いたロックボルトの応力−振動複合信号を高精度デカップリング",
+   "tags": [
+    "FBG",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/photonics13121136",
+   "title": "A Weighted Average Fast Fourier Transform Demodulation Scheme for Noise and Crosstalk Suppression in High-Finesse Fiber Optic Fabry–Perot Sensors",
+   "journal": "Photonics",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.3390/photonics13121136",
+   "one_line": "重み付き平均FFTで高フィネスF-Pセンサのノイズとクロストークを同時抑制",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3743547",
+   "title": "An Online Measurement Method for Depolarizer Parameters in Depolarized Fiber Optic Gyroscopes",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jlt.2026.3743547",
+   "one_line": "DFOGデポラライザーのPMF長・スプライス角をオンライン計測する新手法",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s26237536",
+   "title": "ANTShapes Benchmarking Datasets for Event-Based Object Classification",
+   "journal": "Sensors",
+   "date": "2026-11-29",
+   "url": "https://doi.org/10.3390/s26237536",
+   "one_line": "ANTShapes模擬ツールで生成したイベントビジョン4データセットのSNNベンチマーク",
+   "tags": [
+    "DVS",
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3744126",
+   "title": "A Simulation-Based Magnetostrictive Fiber Bragg Grating Approach for Condition Monitoring of Induction Motors",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3744126",
+   "one_line": "誘導電動機の状態監視向け磁歪FBGマルチフィジクスシミュレーション",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3742128",
+   "title": "Implementation of a compact Neural Network model for Extending the Tip-Clearance Measuring Range of Fiber Optic Bundles",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3742128",
+   "one_line": "コンパクトMLPでファイバーバンドルのブレード先端隙間計測範囲を10倍拡大",
+   "tags": [
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3738296",
+   "title": "Online 3D Deformation Reconstruction of CFRP Laminate Using Femtosecond-Laser-Inscribed FBG Arrays",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jlt.2026.3738296",
+   "one_line": "Carbon fiber reinforced polymer (CFRP) composites are widely used in aerospace and wind energy structures, where online ",
+   "tags": [
+    "fbg"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3743762",
+   "title": "A multifunctional forward Brillouin scattering fiber-optic sensor based on coating modulation",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jlt.2026.3743762",
+   "one_line": "Forward Brillouin scattering(FBS) fiber-optic sensors can utilize radial ($R_{0,m}$) and torsional-radial ($TR_{2,m}$) a",
+   "tags": [
+    "brillouin"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3743439",
+   "title": "Massively Parallel Physical Random Number Generation Using a Dual-output Brillouin Random Fiber Laser",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jlt.2026.3743439",
+   "one_line": "High-speed physical random number generation is essential for secure communication, high-speed encryption and stochastic",
+   "tags": [
+    "brillouin",
+    "rayleigh"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3742357",
+   "title": "Electrospun TiO 2 /Polyimide Nanofibers Functionalized Tilted Fiber Bragg Grating for Enhanced CO 2 Detection",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3742357",
+   "one_line": "Reliable and cost-effective detection of percent-level carbon dioxide (CO2) is important for industrial process control,",
+   "tags": [
+    "fbg"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3743208",
+   "title": "Reflection-Interrogated Directional Curvature Sensor Using Four-Core Helical Long-Period Gratings Cascaded with Fiber Bragg Grating",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3743208",
+   "one_line": "A directional curvature sensor based on four-core fiber helical long-period gratings (HLPGs) cascaded with a fiber Bragg",
+   "tags": [
+    "fbg"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3731656",
+   "title": "In-Situ Recalibration of FBG Strain Sensors Using a Hybrid CI-PatchTST Network",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3731656",
+   "one_line": "Fiber Bragg grating (FBG) strain sensors can show large measurement errors after bonding because installation conditions",
+   "tags": [
+    "fbg"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3743729",
+   "title": "Evaluation of the performance of an inorganic optical fiber sensor for CyberKnife procedures",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3743729",
+   "one_line": "This study evaluated the performance of an inorganic scintillation dosimeter (ISD) based on Gd₂O₂S:Tb for real-time dosi",
+   "tags": [
+    "fiber_sensor"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
 }
