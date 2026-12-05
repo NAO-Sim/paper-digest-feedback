@@ -1,5 +1,21 @@
 {
- "date": "2026-12-01",
- "count": 0,
- "papers": []
+ "date": "2026-12-02",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.3390/s26237625",
+   "title": "Signal Visibility and Waveform Changes in Underwater Distributed Acoustic Sensing with Straight and Helically Wound Cables",
+   "journal": "Sensors",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.3390/s26237625",
+   "one_line": "貯水池水中DASで直線型と螺旋巻き光ファイバーの信号視認性・波形変化を325日間比較",
+   "tags": [
+    "DAS",
+    "marine",
+    "earthquake"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
 }
