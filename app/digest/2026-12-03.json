@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-03",
+ "count": 4,
+ "papers": [
+  {
+   "id": "10.1109/jsen.2026.3727417",
+   "title": "Fiber-Optic Ultrasonic Sensing for Partial-Discharge Detection in Submarine Cable Flexible Joints",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-08-31",
+   "url": "https://doi.org/10.1109/jsen.2026.3727417",
+   "one_line": "マンドレル型音響光学変換器とマイケルソン干渉計で海底ケーブル接続部の部分放電を高感度検出",
+   "tags": [
+    "infrastructure",
+    "marine",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s26237639",
+   "title": "A Physics-Based Digital Twin Monitoring Framework for HVDC Cables",
+   "journal": "Sensors",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.3390/s26237639",
+   "one_line": "DTSと物理モデルを融合したHVDCケーブル向けデジタルツイン監視フレームワーク",
+   "tags": [
+    "DTS",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3728884",
+   "title": "Ultra-Narrow Linewidth Thulium-Doped Fiber Laser Based on Distributed Self-Injection Feedback",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-08-31",
+   "url": "https://doi.org/10.1109/jlt.2026.3728884",
+   "one_line": "UHNA光ファイバ分散帰還で2 μm帯TDFLの線幅を0.59 kHzに圧縮",
+   "tags": [
+    "Rayleigh",
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.05464",
+   "title": "Hollow-Core Fibre Optical Parametric Oscillators",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05464",
+   "one_line": "ガス充填中空コア反共振ファイバーによる同期ポンプ光パラメトリック発振器の実証",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
