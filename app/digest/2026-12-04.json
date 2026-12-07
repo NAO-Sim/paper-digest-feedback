@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-04",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.1364/oe.612839",
+   "title": "Fading suppression in Φ-OTDR using common-source multidimensional diversity and differential-vector summation",
+   "journal": "Optics Express",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1364/oe.612839",
+   "one_line": "共通光源二波長・偏波・周波数の3次元多様性とDVSでΦ-OTDRフェーディングを抑圧",
+   "tags": [
+    "DAS",
+    "Phi-OTDR",
+    "DVS"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
