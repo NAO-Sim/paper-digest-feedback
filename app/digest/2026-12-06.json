@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-06",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.1364/ol.618637",
+   "title": "Amplitude-Adaptive H-infinity Phase Unwrapping for High Stability Real-Time Distributed Shape Sensing OFDR",
+   "journal": "Optics Letters",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/ol.618637",
+   "one_line": "H∞推定器による振幅適応型位相アンラッピングでOFDR形状センシングの安定性を大幅向上",
+   "tags": [
+    "OFDR",
+    "shape-sensing",
+    "Rayleigh"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}

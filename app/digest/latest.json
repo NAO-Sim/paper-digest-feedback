@@ -1,43 +1,18 @@
 {
- "date": "2026-12-05",
- "count": 3,
+ "date": "2026-12-06",
+ "count": 1,
  "papers": [
   {
-   "id": "10.1109/jlt.2026.3730438",
-   "title": "Hermetically Sealed Graphene Diaphragm Fiber Fabry–Perot Probe for Aerodynamic Vector Flow Field Measurement",
-   "journal": "Journal of Lightwave Technology",
-   "date": "2026-09-02",
-   "url": "https://doi.org/10.1109/jlt.2026.3730438",
-   "one_line": "気密封止グラフェンFP-MEMSによる超高感度空力ベクトル流れ場計測",
+   "id": "10.1364/ol.618637",
+   "title": "Amplitude-Adaptive H-infinity Phase Unwrapping for High Stability Real-Time Distributed Shape Sensing OFDR",
+   "journal": "Optics Letters",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/ol.618637",
+   "one_line": "H∞推定器による振幅適応型位相アンラッピングでOFDR形状センシングの安定性を大幅向上",
    "tags": [
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1038/s41598-026-83277-w",
-   "title": "Green-synthesized silver and copper oxide nanoparticles enhance groundnut growth and foliar disease management via seed priming and foliar spray",
-   "journal": "Scientific Reports",
-   "date": "2026-12-05",
-   "url": "https://doi.org/10.1038/s41598-026-83277-w",
-   "one_line": "グアバ抽出液合成AgNPs・CuONPsでラッカセイ葉面病害を防除",
-   "tags": [
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jlt.2026.3729990",
-   "title": "High Power 5 GHz-Level Narrow-Linewidth Fiber Laser With 3 Kilowatts Near Diffraction Limited Output",
-   "journal": "Journal of Lightwave Technology",
-   "date": "2026-09-02",
-   "url": "https://doi.org/10.1109/jlt.2026.3729990",
-   "one_line": "5 GHz狭線幅Ybファイバーレーザーで3 kW近回折限界出力を実証",
-   "tags": [
-    "Brillouin",
-    "other"
+    "OFDR",
+    "shape-sensing",
+    "Rayleigh"
    ],
    "no_abstract": false,
    "followup": false
