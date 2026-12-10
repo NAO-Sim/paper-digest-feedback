@@ -1,18 +1,71 @@
 {
- "date": "2026-12-06",
- "count": 1,
+ "date": "2026-12-07",
+ "count": 5,
  "papers": [
   {
-   "id": "10.1364/ol.618637",
-   "title": "Amplitude-Adaptive H-infinity Phase Unwrapping for High Stability Real-Time Distributed Shape Sensing OFDR",
-   "journal": "Optics Letters",
-   "date": "2026-11-18",
-   "url": "https://doi.org/10.1364/ol.618637",
-   "one_line": "H∞推定器による振幅適応型位相アンラッピングでOFDR形状センシングの安定性を大幅向上",
+   "id": "10.1785/0220260163",
+   "title": "Earthquake Location Using Backprojection with Distributed Acoustic Sensing with Implications for Earthquake Early Warning",
+   "journal": "Seismological Research Letters",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1785/0220260163",
+   "one_line": "DASアレイのP-Sバックプロジェクションによるリアルタイム地震震源位置推定",
    "tags": [
-    "OFDR",
-    "shape-sensing",
-    "Rayleigh"
+    "DAS",
+    "earthquake"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.611263",
+   "title": "Full Poincaré beam through Fresnel-scaled FSO turbulence: an experimental statistical investigation and performance analysis",
+   "journal": "Optics Express",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1364/oe.611263",
+   "one_line": "フルポアンカレビームで大気乱流耐性を実験的に実証",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.618446",
+   "title": "Surface-lattice-resonance-enhanced gold metasurfaces for Q-switched fiber lasers",
+   "journal": "Optics Express",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1364/oe.618446",
+   "one_line": "SLR増強金メタサーフェスでQスイッチファイバーレーザーを実現",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.11380",
+   "title": "Overcoming Coherent Rayleigh Speckle Limitations for Resolution Beyond the Sparrow Criterion",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.11380",
+   "one_line": "スパースコヒーレントスポット照明とSOFIでレイリー限界の2.2倍の超解像を実現",
+   "tags": [
+    "Rayleigh",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/photonics13121163",
+   "title": "Narrow-Linewidth Microwave Synthesis Based on Adaptive Distributed Feedback Laser",
+   "journal": "Photonics",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.3390/photonics13121163",
+   "one_line": "レイリー散乱帰還で5/10/15 GHz帯マイクロ波線幅を10 Hz級に圧縮",
+   "tags": [
+    "Rayleigh",
+    "other"
    ],
    "no_abstract": false,
    "followup": false
