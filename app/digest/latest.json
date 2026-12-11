@@ -1,28 +1,28 @@
 {
- "date": "2026-12-07",
- "count": 5,
+ "date": "2026-12-08",
+ "count": 4,
  "papers": [
   {
-   "id": "10.1785/0220260163",
-   "title": "Earthquake Location Using Backprojection with Distributed Acoustic Sensing with Implications for Earthquake Early Warning",
-   "journal": "Seismological Research Letters",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.1785/0220260163",
-   "one_line": "DASアレイのP-Sバックプロジェクションによるリアルタイム地震震源位置推定",
+   "id": "10.1364/oe.619493",
+   "title": "Suppression of Rayleigh scattering induced parasitic interference via frequency shift modulation",
+   "journal": "Optics Express",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1364/oe.619493",
+   "one_line": "FSM技術でFOISアレイのRBS起因寄生干渉を抑制",
    "tags": [
-    "DAS",
-    "earthquake"
+    "Rayleigh",
+    "other"
    ],
    "no_abstract": false,
    "followup": false
   },
   {
-   "id": "10.1364/oe.611263",
-   "title": "Full Poincaré beam through Fresnel-scaled FSO turbulence: an experimental statistical investigation and performance analysis",
-   "journal": "Optics Express",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.1364/oe.611263",
-   "one_line": "フルポアンカレビームで大気乱流耐性を実験的に実証",
+   "id": "10.1038/s41467-026-79787-w",
+   "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+   "journal": "Nature Communications",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1038/s41467-026-79787-w",
+   "one_line": "グラフェン反射率の湿度非線形変調をFPプローブで機構解明",
    "tags": [
     "other"
    ],
@@ -30,41 +30,28 @@
    "followup": false
   },
   {
-   "id": "10.1364/oe.618446",
-   "title": "Surface-lattice-resonance-enhanced gold metasurfaces for Q-switched fiber lasers",
-   "journal": "Optics Express",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.1364/oe.618446",
-   "one_line": "SLR増強金メタサーフェスでQスイッチファイバーレーザーを実現",
-   "tags": [
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "arxiv:2612.11380",
-   "title": "Overcoming Coherent Rayleigh Speckle Limitations for Resolution Beyond the Sparrow Criterion",
+   "id": "arxiv:2612.13199",
+   "title": "All-fiber ring-cavity for frequency stability transfer at 1.55 $μ$m",
    "journal": "arXiv (preprint)",
-   "date": "2026-12-07",
-   "url": "https://arxiv.org/abs/2612.11380",
-   "one_line": "スパースコヒーレントスポット照明とSOFIでレイリー限界の2.2倍の超解像を実現",
+   "date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.13199",
+   "one_line": "ファイバーリング共振器で1.55μm帯の周波数安定性を転送するコンパクト光源",
    "tags": [
-    "Rayleigh",
     "other"
    ],
    "no_abstract": false,
    "followup": false
   },
   {
-   "id": "10.3390/photonics13121163",
-   "title": "Narrow-Linewidth Microwave Synthesis Based on Adaptive Distributed Feedback Laser",
-   "journal": "Photonics",
-   "date": "2026-12-07",
-   "url": "https://doi.org/10.3390/photonics13121163",
-   "one_line": "レイリー散乱帰還で5/10/15 GHz帯マイクロ波線幅を10 Hz級に圧縮",
+   "id": "10.3390/s26247769",
+   "title": "Object Curvature and Grasping Force Estimation Using a Bending-Type Smart Artificial Muscle with an Integrated Optical Fibre Sensor",
+   "journal": "Sensors",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.3390/s26247769",
+   "one_line": "B-SAMの曲げ損失とLSTMで把持曲率・力を外部センサなしに推定",
    "tags": [
-    "Rayleigh",
+    "shape-sensing",
+    "ML",
     "other"
    ],
    "no_abstract": false,

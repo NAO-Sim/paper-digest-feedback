@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-08",
+ "count": 4,
+ "papers": [
+  {
+   "id": "10.1364/oe.619493",
+   "title": "Suppression of Rayleigh scattering induced parasitic interference via frequency shift modulation",
+   "journal": "Optics Express",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1364/oe.619493",
+   "one_line": "FSM技術でFOISアレイのRBS起因寄生干渉を抑制",
+   "tags": [
+    "Rayleigh",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1038/s41467-026-79787-w",
+   "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+   "journal": "Nature Communications",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1038/s41467-026-79787-w",
+   "one_line": "グラフェン反射率の湿度非線形変調をFPプローブで機構解明",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.13199",
+   "title": "All-fiber ring-cavity for frequency stability transfer at 1.55 $μ$m",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.13199",
+   "one_line": "ファイバーリング共振器で1.55μm帯の周波数安定性を転送するコンパクト光源",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s26247769",
+   "title": "Object Curvature and Grasping Force Estimation Using a Bending-Type Smart Artificial Muscle with an Integrated Optical Fibre Sensor",
+   "journal": "Sensors",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.3390/s26247769",
+   "one_line": "B-SAMの曲げ損失とLSTMで把持曲率・力を外部センサなしに推定",
+   "tags": [
+    "shape-sensing",
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
