@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-09",
+ "count": 2,
+ "papers": [
+  {
+   "id": "10.3390/photonics13121174",
+   "title": "Longitudinal and Radial Temperature Distribution in a Metallic Pipe Hosting Medium-Voltage Cables: Experimental Campaign and Finite-Element Analysis",
+   "journal": "Photonics",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.3390/photonics13121174",
+   "one_line": "BOFDAとFEMで金属管内中圧ケーブルの縦・径方向温度分布を実験・数値的に評価",
+   "tags": [
+    "Brillouin",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.595857",
+   "title": "High-sensitive acoustic sensor based on anti-resonant hollow-core optical fiber with composite sensitive membrane",
+   "journal": "Optics Express",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1364/oe.595857",
+   "one_line": "AR-HCFと複合振動板で高感度広帯域光音響センサを実現",
+   "tags": [
+    "DAS",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
