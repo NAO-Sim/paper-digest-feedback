@@ -1,5 +1,34 @@
 {
- "date": "2026-12-10",
- "count": 0,
- "papers": []
+ "date": "2026-12-11",
+ "count": 2,
+ "papers": [
+  {
+   "id": "10.1109/jlt.2026.3732011",
+   "title": "High Humidity-Enhanced Stability Fabry-Pérot Microcavity Sensor With ppb-Level Ammonia Detection Limit for Room-Temperature Breath Analysis",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-09-08",
+   "url": "https://doi.org/10.1109/jlt.2026.3732011",
+   "one_line": "PDDA/PAA/rGO複合膜FPマイクロキャビティで高湿度下ppbレベルNH3呼気分析",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s26247845",
+   "title": "Static Error Decomposition of Dual Fiber Bragg Grating Binocular Load Cells for Uroflowmetry Using Accredited Laboratory Data",
+   "journal": "Sensors",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.3390/s26247845",
+   "one_line": "重力式尿流量計向け双FBGロードセルの静的誤差を公認試験所データで分解定量",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
 }
