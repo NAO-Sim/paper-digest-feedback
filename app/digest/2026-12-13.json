@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-13",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.1109/jsen.2026.3730479",
+   "title": "Joint Spectral Fingerprint Identification Method for Cascaded 7C-PCF-NCF SPR Dual-RI Sensor",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-09-10",
+   "url": "https://doi.org/10.1109/jsen.2026.3730479",
+   "one_line": "カスケードSPRファイバー2領域の屈折率を結合スペクトルから同時識別",
+   "tags": [
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}

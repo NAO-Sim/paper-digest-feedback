@@ -1,162 +1,17 @@
 {
- "date": "2026-12-12",
- "count": 11,
+ "date": "2026-12-13",
+ "count": 1,
  "papers": [
   {
-   "id": "10.1109/jsen.2026.3747876",
-   "title": "Confidence-Calibrated Weighted Cross-Correlation for OFDR Fiber Sensors",
+   "id": "10.1109/jsen.2026.3730479",
+   "title": "Joint Spectral Fingerprint Identification Method for Cascaded 7C-PCF-NCF SPR Dual-RI Sensor",
    "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3747876",
-   "one_line": "OFDRのレイリースペクトルシフト推定に信頼度較正付き重み付き相互相関を適用",
+   "date": "2026-09-10",
+   "url": "https://doi.org/10.1109/jsen.2026.3730479",
+   "one_line": "カスケードSPRファイバー2領域の屈折率を結合スペクトルから同時識別",
    "tags": [
-    "OFDR",
-    "Rayleigh",
-    "ML"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3748475",
-   "title": "Distributed Temperature–Strain Discrimination Based on Brillouin Dynamic Grating Reflection and Rayleigh Backscattering",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3748475",
-   "one_line": "BDG反射とRBSの同時取得で高精度な分布型温度・ひずみ識別を実現",
-   "tags": [
-    "Rayleigh",
-    "Brillouin",
-    "infrastructure"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3745643",
-   "title": "Mask-Guided Dual-Channel Neural Network for DAS-VSP Data Reconstruction",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3745643",
-   "one_line": "空間マスクガイドの二チャンネルNNによるDAS-VSPトレースギャップ補間",
-   "tags": [
-    "DAS",
-    "borehole",
-    "ML"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3745623",
-   "title": "Transferring Visual Priors for DAS-VSP Data Denoising: A Dual-Branch Modulation Framework Under Limited Data",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3745623",
-   "one_line": "視覚基盤モデル転移によるDAS-VSPノイズ除去フレームワーク",
-   "tags": [
-    "DAS",
-    "borehole",
-    "ML"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3748108",
-   "title": "An Ultra-Sensitive Near-Infrared SPR Fiber Sensor for Simultaneous Measurement of Seawater Salinity and Temperature",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3748108",
-   "one_line": "TiO2/MoS2修飾PCFデュアルチャンネルNIR-SPRで海水塩分・温度を同時高感度計測",
-   "tags": [
-    "marine",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3749303",
-   "title": "Training Dataset Design for CNN-Based Peak Wavelength Estimation of Highly Overlapped Identical-Wavelength FBG Spectra",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3749303",
-   "one_line": "Sinc²-Gaussianモデルと重複指向サンプリングでCNN学習データを設計し高密度FBG復調精度を向上",
-   "tags": [
-    "FBG",
-    "ML"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1038/s41467-026-80140-4",
-   "title": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
-   "journal": "Nature Communications",
-   "date": "2026-12-12",
-   "url": "https://doi.org/10.1038/s41467-026-80140-4",
-   "one_line": "FI駆動メタサーフェスでファイバ端面に15pm分解能スペクトロメータを実現",
-   "tags": [
-    "FBG",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3748147",
-   "title": "Silicone Hydrogel-Quantum Dot Fiber Sensor for Cu 2+ Detection",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3748147",
-   "one_line": "高透過率シリコーンハイドロゲル封入量子ドットによる蛍光消光型Cu2+光ファイバーセンサー",
-   "tags": [
-    "quantum",
-    "marine",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.3390/photonics13121182",
-   "title": "Robust Nonlinear Optical Limiter of Nanosecond Pulsed Laser Based on Stimulated Brillouin Scattering in Optical Fiber",
-   "journal": "Photonics",
-   "date": "2026-12-12",
-   "url": "https://doi.org/10.3390/photonics13121182",
-   "one_line": "ナノ秒パルスレーザー向けSBSファイバー光リミタの湾曲耐性を実証",
-   "tags": [
-    "Brillouin",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1109/jsen.2026.3742631",
-   "title": "Deep Learning-enhanced Speech Detection in Noisy Environments Using A Fiber Bragg Grating-based Throat Microphone",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-01-01",
-   "url": "https://doi.org/10.1109/jsen.2026.3742631",
-   "one_line": "FBGスロートマイクとLSTMで騒音環境の音声明瞭度を改善",
-   "tags": [
-    "FBG",
     "ML",
     "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "arxiv:2612.19593",
-   "title": "Widely Tunable Slow/Fast Light in a Twisted Gain Medium",
-   "journal": "arXiv (preprint)",
-   "date": "2026-12-12",
-   "url": "https://arxiv.org/abs/2612.19593",
-   "one_line": "Polarization-dependent gain in twisted birefringent media has recently been shown to produce ultra-narrow spectral featu",
-   "tags": [
-    "brillouin"
    ],
    "no_abstract": false,
    "followup": false
