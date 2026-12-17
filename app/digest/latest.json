@@ -1,16 +1,58 @@
 {
- "date": "2026-12-13",
- "count": 1,
+ "date": "2026-12-14",
+ "count": 4,
  "papers": [
   {
-   "id": "10.1109/jsen.2026.3730479",
-   "title": "Joint Spectral Fingerprint Identification Method for Cascaded 7C-PCF-NCF SPR Dual-RI Sensor",
-   "journal": "IEEE Sensors Journal",
-   "date": "2026-09-10",
-   "url": "https://doi.org/10.1109/jsen.2026.3730479",
-   "one_line": "カスケードSPRファイバー2領域の屈折率を結合スペクトルから同時識別",
+   "id": "10.3390/photonics13121187",
+   "title": "Wideband Mode-Hop-Free Tunable III-V/Si3N4 Hybrid ECL for High-Resolution OFDR System",
+   "journal": "Photonics",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.3390/photonics13121187",
+   "one_line": "III-V/Si3N4ハイブリッド外部キャビティレーザで2.2mm分解能OFDRを実現",
    "tags": [
+    "OFDR"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1038/s41467-026-80374-2",
+   "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals",
+   "journal": "Nature Communications",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1038/s41467-026-80374-2",
+   "one_line": "ZnO薄膜トランジスタで双極性物理リザバーコンピューティングを実現",
+   "tags": [
+    "DVS",
     "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.23258",
+   "title": "Defining the Effective Length of Bloch Waves via the Uncertainty Principle",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23258",
+   "one_line": "不確定性原理でブロッホ波の有効長を閉形式定義しFBG設計則を提示",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/photonics13121186",
+   "title": "An Optical-Switch-Based Framework for Low-Loss Optical Path Restoration in Fiber Sensor Networks",
+   "journal": "Photonics",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.3390/photonics13121186",
+   "one_line": "光スイッチと IPSO でファイバーセンサー網の低損失経路復旧を実現",
+   "tags": [
+    "infrastructure",
     "other"
    ],
    "no_abstract": false,
