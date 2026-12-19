@@ -1,16 +1,45 @@
 {
- "date": "2026-12-15",
- "count": 5,
+ "date": "2026-12-16",
+ "count": 4,
  "papers": [
   {
-   "id": "10.3390/photonics13121193",
-   "title": "Application of Fiber Optic Sensing Technology in Human Motion Parameter Monitoring and Sports Science: Progress, Challenges, and Prospects",
-   "journal": "Photonics",
-   "date": "2026-12-15",
-   "url": "https://doi.org/10.3390/photonics13121193",
-   "one_line": "スポーツ科学向け光ファイバーセンシングの2026年体系的レビュー",
+   "id": "10.1364/ol.615976",
+   "title": "Spatial-frequency-extended quantitative phase imaging with complementary wavefront and oblique-illumination intensity measurements",
+   "journal": "Optics Letters",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1364/ol.615976",
+   "one_line": "QWLSIと斜め照明を融合した広帯域定量位相イメージング手法H-QPIを提案",
    "tags": [
     "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.26598",
+   "title": "Modeling polarization in spun, arbitrarily routed optical fiber with Bifrost.jl",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26598",
+   "one_line": "物理パラメータ駆動の光ファイバー偏光計算Juliaパッケージ",
+   "tags": [
+    "shape-sensing",
+    "quantum",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.26871",
+   "title": "Full temporal response encoding for multistate microwave frequency sensing in a Brillouin photonic link",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26871",
+   "one_line": "SBSフォトニックリンクでマイクロ波周波数を時間波形符号化し多状態識別する手法",
+   "tags": [
+    "Brillouin",
     "ML",
     "other"
    ],
@@ -18,54 +47,12 @@
    "followup": false
   },
   {
-   "id": "10.1364/prj.607456",
-   "title": "First demonstration of single-ended OTDR GFE identification and correction over a 100-km hollow-core fiber link",
-   "journal": "Photonics Research",
-   "date": "2026-12-17",
-   "url": "https://doi.org/10.1364/prj.607456",
-   "one_line": "100km中空コアファイバーで片端単独GFE同定・補正を初実証",
-   "tags": [
-    "Rayleigh",
-    "infrastructure",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.1364/prj.615004",
-   "title": "Ultra-sensitive velocimetry via intracavity feedback of a narrow-linewidth Brillouin microlaser",
-   "journal": "Photonics Research",
-   "date": "2026-12-16",
-   "url": "https://doi.org/10.1364/prj.615004",
-   "one_line": "カスケードBrillouinマイクロレーザーで超高感度LDV実現",
-   "tags": [
-    "Brillouin",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.3390/s26247920",
-   "title": "Measuring Full-Field Temperature Distributions Induced by Electromagnetic Radiation in Soft-Tissue Phantoms",
-   "journal": "Sensors",
-   "date": "2026-12-15",
-   "url": "https://doi.org/10.3390/s26247920",
-   "one_line": "蛍光色素RhBで生体模擬ファントムの全視野温度分布を非接触計測",
-   "tags": [
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "arxiv:2612.25525",
-   "title": "Self-heating monitoring in nanofiber via Brillouin scattering",
-   "journal": "arXiv (preprint)",
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25525",
-   "one_line": "ブリルアン散乱でナノファイバーの光誘起自己発熱を定量計測",
+   "id": "10.1364/ol.618189",
+   "title": "Cascaded WNS–PRBS Hybrid Phase Modulation for Enhanced Stimulated Brillouin Scattering Suppression in Kilowatt-Level Narrow-Linewidth Fiber Amplifiers",
+   "journal": "Optics Letters",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/ol.618189",
+   "one_line": "WNS–PRBS縦続位相変調でSBS閾値3.85 kWを達成",
    "tags": [
     "Brillouin",
     "other"

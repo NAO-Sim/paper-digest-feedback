@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-16",
+ "count": 4,
+ "papers": [
+  {
+   "id": "10.1364/ol.615976",
+   "title": "Spatial-frequency-extended quantitative phase imaging with complementary wavefront and oblique-illumination intensity measurements",
+   "journal": "Optics Letters",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1364/ol.615976",
+   "one_line": "QWLSIと斜め照明を融合した広帯域定量位相イメージング手法H-QPIを提案",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.26598",
+   "title": "Modeling polarization in spun, arbitrarily routed optical fiber with Bifrost.jl",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26598",
+   "one_line": "物理パラメータ駆動の光ファイバー偏光計算Juliaパッケージ",
+   "tags": [
+    "shape-sensing",
+    "quantum",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.26871",
+   "title": "Full temporal response encoding for multistate microwave frequency sensing in a Brillouin photonic link",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.26871",
+   "one_line": "SBSフォトニックリンクでマイクロ波周波数を時間波形符号化し多状態識別する手法",
+   "tags": [
+    "Brillouin",
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/ol.618189",
+   "title": "Cascaded WNS–PRBS Hybrid Phase Modulation for Enhanced Stimulated Brillouin Scattering Suppression in Kilowatt-Level Narrow-Linewidth Fiber Amplifiers",
+   "journal": "Optics Letters",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1364/ol.618189",
+   "one_line": "WNS–PRBS縦続位相変調でSBS閾値3.85 kWを達成",
+   "tags": [
+    "Brillouin",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
