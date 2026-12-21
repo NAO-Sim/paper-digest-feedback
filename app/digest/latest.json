@@ -1,5 +1,35 @@
 {
- "date": "2026-12-17",
- "count": 0,
- "papers": []
+ "date": "2026-12-18",
+ "count": 2,
+ "papers": [
+  {
+   "id": "10.1038/s41598-026-81808-z",
+   "title": "Experimental study on mechanical properties and fracture propagation laws of strongly heterogeneous shale reservoirs in the Sichuan basin",
+   "journal": "Scientific Reports",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1038/s41598-026-81808-z",
+   "one_line": "分布型光ファイバー監視による四川盆地頁岩の亀裂伝播則解明",
+   "tags": [
+    "borehole",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/ol.619144",
+   "title": "Simplified super-resolution spectroscopy with a mode-hopping random fiber Raman laser",
+   "journal": "Optics Letters",
+   "date": "2026-12-18",
+   "url": "https://doi.org/10.1364/ol.619144",
+   "one_line": "ランダムラマンファイバーレーザーで簡略化した超解像分光を実現",
+   "tags": [
+    "Raman",
+    "Rayleigh",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
 }
