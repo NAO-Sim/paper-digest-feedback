@@ -1,15 +1,16 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "count": 1,
  "papers": [
   {
-   "id": "10.1109/jlt.2026.3734517",
-   "title": "Polarization-Dependent Loss and Modal Purity Characteristics of Fused-Tapered Symmetric Few-Mode Fiber Couplers",
-   "journal": "Journal of Lightwave Technology",
-   "date": "2026-09-16",
-   "url": "https://doi.org/10.1109/jlt.2026.3734517",
-   "one_line": "融着テーパー型対称FMFカプラーのPDL・モード純度と構造パラメータの関係を解明",
+   "id": "10.1364/prj.612962",
+   "title": "Coherence-detuning-margin trade-off in common-cavity Brillouin optical frequency division",
+   "journal": "Photonics Research",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.612962",
+   "one_line": "共通共振器ブリルアン光周波数分周のコヒーレンス・デチューニングマージントレードオフを定量化",
    "tags": [
+    "Brillouin",
     "other"
    ],
    "no_abstract": false,

@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-20",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.1364/prj.612962",
+   "title": "Coherence-detuning-margin trade-off in common-cavity Brillouin optical frequency division",
+   "journal": "Photonics Research",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.612962",
+   "one_line": "共通共振器ブリルアン光周波数分周のコヒーレンス・デチューニングマージントレードオフを定量化",
+   "tags": [
+    "Brillouin",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
