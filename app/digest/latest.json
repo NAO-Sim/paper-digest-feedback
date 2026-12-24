@@ -1,16 +1,71 @@
 {
- "date": "2026-12-20",
- "count": 1,
+ "date": "2026-12-21",
+ "count": 5,
  "papers": [
   {
-   "id": "10.1364/prj.612962",
-   "title": "Coherence-detuning-margin trade-off in common-cavity Brillouin optical frequency division",
-   "journal": "Photonics Research",
-   "date": "2026-12-23",
-   "url": "https://doi.org/10.1364/prj.612962",
-   "one_line": "共通共振器ブリルアン光周波数分周のコヒーレンス・デチューニングマージントレードオフを定量化",
+   "id": "10.3390/s26248095",
+   "title": "Numerical Simulation and Distributed Fiber-Optic Monitoring of Gas–Water Two-Phase Flow Characteristics in Inclined Wellbores",
+   "journal": "Sensors",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.3390/s26248095",
+   "one_line": "VOFシミュレーションとDASで傾斜坑井の気水二相流を統合解析",
+   "tags": [
+    "DAS",
+    "borehole"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/oe.620832",
+   "title": "Dual-Path Periodic Polarization Scrambling for High-Precision Coded-BOTDA",
+   "journal": "Optics Express",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1364/oe.620832",
+   "one_line": "両経路DP-PPSで符号化BOTDAの偏波フェージングを低減",
    "tags": [
     "Brillouin",
+    "BOTDA"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1038/s41598-026-84084-z",
+   "title": "Centrifugation-based generation of ASC-like mesenchymal cells with a distinct molecular profile",
+   "journal": "Scientific Reports",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1038/s41598-026-84084-z",
+   "one_line": "遠心分離でASC様間葉系細胞を迅速作製する新手法",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1364/ol.621892",
+   "title": "Fiber cavities for frequency-stability transfer at the 10 −15 level",
+   "journal": "Optics Letters",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1364/ol.621892",
+   "one_line": "FBGファブリペローキャビティで10⁻¹⁵レベルの周波数安定性転送を実現",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "arxiv:2612.35066",
+   "title": "In silico-trained lensless multi-core fiber endoscopy for label-free subcellular imaging",
+   "journal": "arXiv (preprint)",
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35066",
+   "one_line": "物理エンコードモデルFiBREによるインシリコ訓練MCFレンズレス内視鏡",
+   "tags": [
+    "ML",
     "other"
    ],
    "no_abstract": false,
