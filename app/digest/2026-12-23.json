@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-23",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.1364/prj.609012",
+   "title": "Microstructure-engineered multimode transport for nonlinear feature mapping in optical neural computing",
+   "journal": "Photonics Research",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.609012",
+   "one_line": "マイクロボイドMMFで光学ニューラルネットワークの非線形特徴生成を強化",
+   "tags": [
+    "ML",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}

@@ -1,46 +1,16 @@
 {
- "date": "2026-12-22",
- "count": 3,
+ "date": "2026-12-23",
+ "count": 1,
  "papers": [
   {
-   "id": "10.1038/s41598-026-84743-1",
-   "title": "Distributed acoustic fiber sensing aids research campuses and large scientific infrastructures as exemplified by the Hamburg WAVE proto-network",
-   "journal": "Scientific Reports",
-   "date": "2026-12-22",
-   "url": "https://doi.org/10.1038/s41598-026-84743-1",
-   "one_line": "研究キャンパス12km超DASネットワークで環境振動を広域監視",
+   "id": "10.1364/prj.609012",
+   "title": "Microstructure-engineered multimode transport for nonlinear feature mapping in optical neural computing",
+   "journal": "Photonics Research",
+   "date": "2026-12-23",
+   "url": "https://doi.org/10.1364/prj.609012",
+   "one_line": "マイクロボイドMMFで光学ニューラルネットワークの非線形特徴生成を強化",
    "tags": [
-    "DAS",
-    "earthquake",
-    "infrastructure"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "10.3390/s0004743810",
-   "title": "CF-Spikformer: Bridging Spatial Truncation and Adaptive Neurodynamics for Efficient Vision",
-   "journal": "Sensors",
-   "date": "2026-12-22",
-   "url": "https://doi.org/10.3390/s0004743810",
-   "one_line": "粗→精選択とSCLIFニューロンで効率化したスパイキングViT",
-   "tags": [
-    "DVS",
     "ML",
-    "other"
-   ],
-   "no_abstract": false,
-   "followup": false
-  },
-  {
-   "id": "arxiv:2612.37159",
-   "title": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
-   "journal": "arXiv (preprint)",
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37159",
-   "one_line": "円筒FBGを外積代数・離散電磁気学で幾何学的に定式化",
-   "tags": [
-    "FBG",
     "other"
    ],
    "no_abstract": false,
