@@ -1,17 +1,34 @@
 {
- "date": "2026-12-23",
- "count": 1,
+ "date": "2026-12-24",
+ "count": 2,
  "papers": [
   {
-   "id": "10.1364/prj.609012",
-   "title": "Microstructure-engineered multimode transport for nonlinear feature mapping in optical neural computing",
-   "journal": "Photonics Research",
-   "date": "2026-12-23",
-   "url": "https://doi.org/10.1364/prj.609012",
-   "one_line": "マイクロボイドMMFで光学ニューラルネットワークの非線形特徴生成を強化",
+   "id": "10.3390/photonics0004765424",
+   "title": "Slack-Aware Georeferencing of Deployed Telecommunication Fibers Using Coherent and Brillouin Optical Time-Domain Reflectometry",
+   "journal": "Photonics",
+   "date": "2026-12-24",
+   "url": "https://doi.org/10.3390/photonics0004765424",
+   "one_line": "B-OTDRとC-OTDRを融合した地中通信ファイバーのスラック考慮型地理参照",
    "tags": [
-    "ML",
-    "other"
+    "Brillouin",
+    "BOTDR",
+    "Rayleigh",
+    "DAS",
+    "Phi-OTDR",
+    "DTS"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.3390/s0004746920",
+   "title": "Benchtop Evaluation of a Dual-Orientation Fiber Bragg Grating Silicone Sleeve Read by a Handheld AWG Interrogator at Caliper-Set Stops",
+   "journal": "Sensors",
+   "date": "2026-12-24",
+   "url": "https://doi.org/10.3390/s0004746920",
+   "one_line": "携帯型AWG照合器で双方向FBGシリコーンスリーブの径・長さを卓上評価",
+   "tags": [
+    "FBG"
    ],
    "no_abstract": false,
    "followup": false
