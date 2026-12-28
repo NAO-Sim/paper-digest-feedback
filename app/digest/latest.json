@@ -1,34 +1,31 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "count": 2,
  "papers": [
   {
-   "id": "10.3390/photonics0004765424",
-   "title": "Slack-Aware Georeferencing of Deployed Telecommunication Fibers Using Coherent and Brillouin Optical Time-Domain Reflectometry",
-   "journal": "Photonics",
-   "date": "2026-12-24",
-   "url": "https://doi.org/10.3390/photonics0004765424",
-   "one_line": "B-OTDRとC-OTDRを融合した地中通信ファイバーのスラック考慮型地理参照",
+   "id": "10.1109/jlt.2026.3736500",
+   "title": "Research on Temperature Decoupling for Adjacent Temperature Regions Based on Feature Combination With RDTS System",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-09-22",
+   "url": "https://doi.org/10.1109/jlt.2026.3736500",
+   "one_line": "隣接する2つの短距離温度領域を特徴量組み合わせで個別復調するRDTS手法",
    "tags": [
-    "Brillouin",
-    "BOTDR",
-    "Rayleigh",
-    "DAS",
-    "Phi-OTDR",
+    "Raman",
     "DTS"
    ],
    "no_abstract": false,
    "followup": false
   },
   {
-   "id": "10.3390/s0004746920",
-   "title": "Benchtop Evaluation of a Dual-Orientation Fiber Bragg Grating Silicone Sleeve Read by a Handheld AWG Interrogator at Caliper-Set Stops",
-   "journal": "Sensors",
-   "date": "2026-12-24",
-   "url": "https://doi.org/10.3390/s0004746920",
-   "one_line": "携帯型AWG照合器で双方向FBGシリコーンスリーブの径・長さを卓上評価",
+   "id": "10.1109/jlt.2026.3736714",
+   "title": "Integrated Optical Waveguide Bragg Grating Sensing Based on Cladding Thickness Engineering and SPR-Assisted Signal Recovery",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-09-22",
+   "url": "https://doi.org/10.1109/jlt.2026.3736714",
+   "one_line": "クラッド厚制御とAu薄膜SPRでオンチップ導波路FBGの屈折率感度を向上",
    "tags": [
-    "FBG"
+    "FBG",
+    "other"
    ],
    "no_abstract": false,
    "followup": false
