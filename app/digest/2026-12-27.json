@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-27",
+ "count": 9,
+ "papers": [
+  {
+   "id": "10.1109/jsen.2026.3751430",
+   "title": "Improved Multipoint Disturbance Localization Based on SWT-ASWC for Interferometric Distributed Optical Fiber Disturbance Sensing",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3751430",
+   "one_line": "SWT-ASWCで干渉型DFOSの多点外乱位置標定精度を向上",
+   "tags": [
+    "DAS",
+    "DVS",
+    "infrastructure"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3756233",
+   "title": "Influence of Cable Configuration on Underwater Distributed Acoustic Sensing",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3756233",
+   "one_line": "コイル形状ケーブルが水中DAS音響感度を最大20dB以上向上",
+   "tags": [
+    "DAS",
+    "marine"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3735510",
+   "title": "Multi-Covariate Imaging of Sub-Resolution Targets Combined With Minimum Variance-Based Adaptive Weighting for Ultrafast Ultrasound Imaging",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-09-24",
+   "url": "https://doi.org/10.1109/jsen.2026.3735510",
+   "one_line": "MISTにEIBMV適応重み付けを導入し超音波イメージングの分解能・コントラストを大幅改善",
+   "tags": [
+    "DAS",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jlt.2026.3733613",
+   "title": "Gain Compensation-Enhanced High-Accuracy SPR Biosensor for Glucose Concentration Detection",
+   "journal": "Journal of Lightwave Technology",
+   "date": "2026-09-24",
+   "url": "https://doi.org/10.1109/jlt.2026.3733613",
+   "one_line": "蛍光ゲイン補償でSPRセンサーのFWHMを縮小しグルコース検出精度を79%向上",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3751806",
+   "title": "Nitinol-Assisted Multicore Fiber Bragg Grating Sensors for Finger Joint Curvature Tracking",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3751806",
+   "one_line": "NiTiチューブ封入MCF-FBGで指関節曲率を平均誤差4%で追跡",
+   "tags": [
+    "FBG",
+    "shape-sensing"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3755922",
+   "title": "Tactile force sensors based on multicore fiber Bragg gratings",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3755922",
+   "one_line": "マルチコアFBGを用いた自己温度補償型ウェアラブル触覚力センサ",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3731528",
+   "title": "Computationally Efficient Static North-Finding: Decoupled AHRS, RLS Bias Estimation, and Attitude Error Analysis",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-09-24",
+   "url": "https://doi.org/10.1109/jsen.2026.3731528",
+   "one_line": "FOGを用いたGNSS不要北方位探索の計算効率化EKF+RLS手法",
+   "tags": [
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3753441",
+   "title": "Geometry-Driven Design of a Polymer-Embedded FBG Sensor for Adhesive-Free Cardiorespiratory Monitoring",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3753441",
+   "one_line": "ダンベル型シリコーン封止FBGで接着剤不要の心肺モニタリングを実現",
+   "tags": [
+    "FBG",
+    "other"
+   ],
+   "no_abstract": false,
+   "followup": false
+  },
+  {
+   "id": "10.1109/jsen.2026.3754432",
+   "title": "Golomb Poly-phase Coding for Phase-sensitive OTDR",
+   "journal": "IEEE Sensors Journal",
+   "date": "2026-01-01",
+   "url": "https://doi.org/10.1109/jsen.2026.3754432",
+   "one_line": "(アブストラクト無し)",
+   "tags": [
+    "otdr"
+   ],
+   "no_abstract": true,
+   "followup": false
+  }
+ ]
+}
