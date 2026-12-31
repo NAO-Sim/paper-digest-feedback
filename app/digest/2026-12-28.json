@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-28",
+ "count": 1,
+ "papers": [
+  {
+   "id": "10.3390/photonics0004745982",
+   "title": "Picotesla Magnetic Field Detection via Metglas 2605SC and Distributed Acoustic Sensing Fiber for Investigating Engineering Optimization",
+   "journal": "Photonics",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.3390/photonics0004745982",
+   "one_line": "Metglas 2605SCとDASファイバで50.5 pTの磁場検出を実現",
+   "tags": [
+    "FBG",
+    "DAS"
+   ],
+   "no_abstract": false,
+   "followup": false
+  }
+ ]
+}
